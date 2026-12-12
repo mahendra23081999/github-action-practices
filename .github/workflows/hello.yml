@@ -1,0 +1,14 @@
+#workflow
+name : Hello
+
+on: 
+  workflow_dispatch:
+
+#job
+jobs:
+  say-hello:
+  runs-on: ubuntu-lastest
+  steps:
+    -name:says hello to everyone
+    run:echo "Hello Devops"
+  
