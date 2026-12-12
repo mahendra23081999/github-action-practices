@@ -7,8 +7,8 @@ on:
 #job
 jobs:
   say-hello:
-  runs-on: ubuntu-lastest
-  steps:
-    -name:says hello to everyone
-    run:echo "Hello Devops"
+   runs-on: ubuntu-latest
+   steps:
+    - name: says hello to everyone
+    run: echo "Hello Devops"
   
