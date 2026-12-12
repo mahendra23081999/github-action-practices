@@ -4,9 +4,8 @@ name: Hello
 #on tell when the workflow should run (Give indentation by tab)
 on: 
   workflow_dispatch:
-
-
-# jobs
+  
+# Jobs
 jobs: 
 
  say-hello: 
