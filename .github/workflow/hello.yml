@@ -1,0 +1,15 @@
+# workflow 
+name: Hello
+
+#on tell when the workflow should run (Give indentation by tab)
+on: 
+  workflow_dispatc:
+
+
+# job 
+ say-hello: 
+   runs-on: ubuntu-latest
+   step:
+     - name: Say hello to eveyone
+       run: echo "Hello Devops"
+
