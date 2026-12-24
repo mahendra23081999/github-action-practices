@@ -3,6 +3,9 @@ name = "Alex"
 length = 5
 width = 3
 
+
+
+
 # Perform a simple calculation
 area = length * width
 
