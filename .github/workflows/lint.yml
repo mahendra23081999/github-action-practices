@@ -16,6 +16,11 @@ jobs:
     steps:
       - name: checkout/clone  the code
         uses: actions/checkout@v7
+
+      # this step check install the liniting tool
+      - name: Install Linter
+        run: pip install ruff
+        
         
         
         
